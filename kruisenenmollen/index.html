@@ -25,9 +25,8 @@
       console.log(err);
       if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a mol with ${data.kruisenenmollen}")
     });
-    
-    let toonaard = getElementById('toonaard')
-    let toonaard = data.toonaard;
+
+    console.log(data.toonaard)
     
     let checkAnswer = getElementById('answer');
     if(checkAnswer = data.kruisenenmollen) {
@@ -49,7 +48,6 @@
       </h1>
       <br>
       <br>
-      <output type="text" id="toonaard"></output>
       <input type="text" id="answer"> kruisen/mollen<br><br>
       <input type="submit" value="Verbeter" id="submitBtn">
       
