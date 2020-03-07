@@ -26,7 +26,20 @@
       if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a mol with ${data.kruisenenmollen}")
     });
     
-    getElementById('answer')
+    let toonaard = getElementById('toonaard')
+    let toonaard = data.toonaard;
+    
+    let checkAnswer = getElementById('answer');
+    if(checkAnswer = data.kruisenenmollen) {
+      
+        alert(`✔️ | Juist! ${data.toonaard} heeft inderdaad ${data.kruisenenmollen} kruisen/mollen.`)
+      
+      } else {
+        
+        alert(`❌ | Fout! ${data.toonaard} heeft niet ${checkAnswer}, maar ${data.kruisenenmollen} kruisen/mollen.`)
+      }
+    }
+    
   </script>
   
   <body>
@@ -36,7 +49,8 @@
       </h1>
       <br>
       <br>
-      <input type="text" id="answer"> kruisen<br><br>
+      <output type="text" id="toonaard"></output>
+      <input type="text" id="answer"> kruisen/mollen<br><br>
       <input type="submit" value="Verbeter" id="submitBtn">
       
     </center>
