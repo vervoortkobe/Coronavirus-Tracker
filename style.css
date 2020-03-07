@@ -12,7 +12,7 @@ body {
 button {
   color: white;
   font-family: helvetica, arial, sans-serif;
-  background-color: #000000;
+  background-color: transparent;
   height: 50px;
   width: 250px;
   margin-top: 200px;
