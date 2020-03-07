@@ -19,21 +19,18 @@ button {
   margin-right: 835px;
 }
 
-#kruisenAnswer {
+#answer {
   color: white;
   font-family: helvetica, arial, sans-serif;
   font-size: 150%;
   background-color: transparent;
-  height: 45px;
-  width: 65px;
-  margin-top: 200px;
+  margin-top: 300px;
   margin-right: 0px;
 }
 
 #submitBtn {
   color: white;
   font-family: helvetica, arial, sans-serif;
+  font-size: 100%;
   background-color: transparent;
-  height: 65px;
-  width: 80px;
 }

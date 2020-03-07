@@ -18,3 +18,19 @@ button {
   margin-top: 200px;
   margin-right: 835px;
 }
+
+#answer {
+  color: white;
+  font-family: helvetica, arial, sans-serif;
+  font-size: 150%;
+  background-color: transparent;
+  margin-top: 300px;
+  margin-right: 0px;
+}
+
+#submitBtn {
+  color: white;
+  font-family: helvetica, arial, sans-serif;
+  font-size: 100%;
+  background-color: transparent;
+}
