@@ -11,23 +11,7 @@
     <link rel="stylesheet" href="/style.css">
     
     <script src="/script.js" defer></script>
-  </head>
-  
-  <script>
-    fetch('https://json-rest-get-api.glitch.me/api/letter')
-    .then(function (response) {
-    return response.json();
-  })
-  .then(function (data) {
-    alert(`${data.letter}`);
-  })
-  .catch(function (err) {
-    console.log(err);
-      
-    if(!data.letter) return alert("ERROR 409: Error while fetching a letter with ${data.letter}")
-  });
-  </script>
-  
+  </head> 
   <body>
     <center>
       <h1>
