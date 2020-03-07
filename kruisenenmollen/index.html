@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Kruisen en mollen oefenen | #/b | Kruisen en mollen</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kruisen en mollen oefenen">
+    <meta name="keywords" content="Kruisen en mollen oefenen">
+    
+    <link rel="stylesheet" href="/kruisen/style.css">
+    
+    <script src="/kruisen/script.js" defer></script>
+  </head>
+  
+  <script>
+    fetch('https://kruisen-en-mollen.glitch.me/api/kruisenenmollen')
+    .then(function (response) {
+      return response.json();
+    })
+    .then(function (data) {
+      alert(`${data.kruisenenmollen}`);
+    })
+    .catch(function (err) {
+      console.log(err);
+      if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a mol with ${data.kruisenenmollen}")
+    });
+    
+    getElementById('answer')
+  </script>
+  
+  <body>
+    <center>
+      <h1>
+        #/b | Hoeveel kruisen/mollen heeft:
+      </h1>
+      <br>
+      <br>
+      <input type="text" id="answer"> kruisen<br><br>
+      <input type="submit" value="Verbeter" id="submitBtn">
+      
+    </center>
+  </body>
+</html>
