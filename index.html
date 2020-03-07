@@ -1,22 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
- <header>
-  <title>Kruisen en mollen oefenen</title>
-   <meta name="description" content="Kruisen en mollen oefenen">
-   <meta name="keywords" content="kruisen en mollen oefenen">
-  </header>
+  <head>
+    <title>Kruisen en mollen oefenen</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kruisen en mollen oefenen">
+    <meta name="keywords" content="Kruisen en mollen oefenen">
+    
+    <link rel="stylesheet" href="/style.css">
+    
+    <script src="/script.js" defer></script>
+  </head>
+  
+  <script>
+    fetch('https://json-rest-get-api.glitch.me/api/letter')
+    .then(function (response) {
+    return response.json();
+  })
+  .then(function (data) {
+    alert(`${data.letter}`);
+  })
+  .catch(function (err) {
+    console.log(err);
+      
+    if(!data.letter) return alert("ERROR 409: Error while fetching a letter with ${data.letter}")
+  });
+  </script>
+  
   <body>
     <center>
       <h1>
-        Kies wat je wil oefenen
+        Kies wat je wil oefenen:
       </h1>
+      <br>
+      <br>
       <a href="https://kruisen-en-mollen-oefenen.glitch.me/kruisen">
-        <button type="button" class="btn btn-indigo btn-lg" style="float:right" id="btnkruisen">
+        <button type="button" class="btn btn-indigo btn-lg" style="float:right">
           # | Oefen de KRUISEN
         </button>
-      </a>
+      </a><br>
       <a href="https://kruisen-en-mollen-oefenen.glitch.me/mollen">
-        <button type="button" class="btn btn-indigo btn-lg" style="float:right" id="btnmollen">
+        <button type="button" class="btn btn-indigo btn-lg" style="float:right">
           b | Oefen de MOLLEN
         </button>
       </a>

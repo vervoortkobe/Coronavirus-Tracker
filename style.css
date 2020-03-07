@@ -2,11 +2,13 @@ body {
   color: white;
   font-family: helvetica, arial, sans-serif;
   margin: 0 auto;
-  background-color: #000000;
+  background-image: url('');
+  background-size: cover;
+  height: 
   text-align: center;
 }
 
-btnkruisen {
+button {
   color: white;
   font-family: helvetica, arial, sans-serif;
   background-color: #000000;
@@ -16,12 +18,13 @@ btnkruisen {
   margin-right: 835px;
 }
 
-btnmollen {
-  color: white;
-  font-family: helvetica, arial, sans-serif;
-  background-color: #000000;
-  height: 50px;
-  width: 250px;
-  margin-top: 200px;
-  margin-right: 835px;
+body{
+    background-image: url('http://i.stack.imgur.com/kx8MT.gif');
+    background-size: cover;
+    
+    
+    
+    height: 100vh;
+    padding:0;
+    margin:0;
 }
