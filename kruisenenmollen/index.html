@@ -8,27 +8,11 @@
     <meta name="description" content="Kruisen en mollen oefenen">
     <meta name="keywords" content="Kruisen en mollen oefenen">
     
-    <link rel="stylesheet" href="/kruisen/style.css">
+    <link rel="stylesheet" href="/kruisenenmollen/style.css">
     
-    <script src="/kruisen/script.js" defer></script>
+    <script src="/kruisenenmollen/script.js" defer></script>
   </head>
   
-  <body>
-    <center>
-      <h1>
-        #/b | Hoeveel kruisen/mollen heeft:
-      </h1>
-      <br>
-      <br>
-      <br>
-      <input id="toonaard"><br>
-      <input type="text" id="answer"> kruisen/mollen<br><br>
-      <button type="button" class="btn btn-indigo btn-lg" style="float:right" id="submitBtn" onclick="check">Verbeter</button>
-      
-      <a href="https://kruisen-en-mollen-oefenen.glitch.me/kruisenenmollen">
-        <button type="button" class="btn btn-indigo btn-lg" style="float:right">Genereer andere toonaard</button>
-      </a>
-    </center>
     <script>
       fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
       .then(function (response) {
@@ -40,14 +24,14 @@
         console.log(data.toonaard);
         document.getElementById('toonaard').value = data.toonaard;
     
-      function check () {
+      function checkAnswer() {
 
         let checkAnswer = document.getElementById('answer');
         if(checkAnswer = data.kruisenenmollen) {
       
             alert(`✔️ | Juist! ${data.toonaard} heeft inderdaad ${data.kruisenenmollen} kruisen/mollen.`)
             .then(window.location.href="https://kruisen-en-mollen-oefenen.glitch.me/kruisenenmollen")
-            .then(document.getElementById('answer').value === "")
+            .then(document.getElementById('answer').value = "")
           } else {
         
             alert(`❌ | Fout! ${data.toonaard} heeft ${data.kruisenenmollen} kruisen/mollen.`)
@@ -56,6 +40,22 @@
         }
       });
     </script>
-  </body>
   
+  <body>
+    <center>
+      <h1>
+        #/b | Hoeveel kruisen/mollen heeft:
+      </h1>
+      <br>
+      <br>
+      <br>
+      <input id="toonaard"><br>
+      <input type="text" id="answer"> kruisen/mollen<br><br>
+      <button type="button" class="btn btn-indigo btn-lg" style="float:right" id="submitBtn" onclick="checkAnswer()">Verbeter</button>
+      
+      <a href="https://kruisen-en-mollen-oefenen.glitch.me/kruisenenmollen">
+        <button type="button" class="btn btn-indigo btn-lg" style="float:right">Genereer andere toonaard</button>
+      </a>
+    </center>
+  </body>
 </html>
