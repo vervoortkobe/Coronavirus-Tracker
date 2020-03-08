@@ -14,7 +14,9 @@
   </head>
   
   <script>
-    fetch('https://kruisen-en-mollen.glitch.me/api/kruisenenmollen')
+    let data = {};
+    
+    fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
     .then(function (response) {
       return response.json();
     })
@@ -28,7 +30,7 @@
 
     console.log(data.toonaard)
     
-    let checkAnswer = getElementById('answer');
+    let checkAnswer = input;
     if(checkAnswer = data.kruisenenmollen) {
       
         alert(`✔️ | Juist! ${data.toonaard} heeft inderdaad ${data.kruisenenmollen} kruisen/mollen.`)
@@ -36,7 +38,6 @@
       } else {
         
         alert(`❌ | Fout! ${data.toonaard} heeft niet ${checkAnswer}, maar ${data.kruisenenmollen} kruisen/mollen.`)
-      }
     }
     
   </script>
@@ -48,6 +49,9 @@
       </h1>
       <br>
       <br>
+      <div id="fetchedData">
+        undefined
+      </div>
       <input type="text" id="answer"> kruisen/mollen<br><br>
       <input type="submit" value="Verbeter" id="submitBtn">
       
