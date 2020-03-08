@@ -14,30 +14,33 @@
   </head>
   
   <script>
-    let data = fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
+    fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
     .then(function (response) {
       return response.json();
     })
     .then(function (data) {
+      if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a kruis/mol with ${data.kruisenenmollen}")
       alert(`${data.kruisenenmollen}`);
     })
     .catch(function (err) {
       console.log(err);
-      if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a kruis/mol with ${data.kruisenenmollen}")
     });
 
     console.log(data.toonaard)
     
     document.getElementById('toonaard').value = data.toonaard;
     
-    let checkAnswer = document.getElementById("answer")
-    if(checkAnswer = data.kruisenenmollen) {
+    if(document.getElementById('submitBtn').clicked === true) {
       
-        alert(`✔️ | Juist! ${data.toonaard} heeft inderdaad ${data.kruisenenmollen} kruisen/mollen.`)
+      let checkAnswer = document.getElementById("answer")
+      if(checkAnswer = data.kruisenenmollen) {
       
-      } else {
+          alert(`✔️ | Juist! ${data.toonaard} heeft inderdaad ${data.kruisenenmollen} kruisen/mollen.`)
         
-        alert(`❌ | Fout! ${data.toonaard} heeft niet ${checkAnswer}, maar ${data.kruisenenmollen} kruisen/mollen.`)
+        } else {
+        
+          alert(`❌ | Fout! ${data.toonaard} heeft niet ${checkAnswer}, maar ${data.kruisenenmollen} kruisen/mollen.`)
+      }
     }
     
   </script>
@@ -52,7 +55,6 @@
       <a id="toonaard"></a>
       <input type="text" id="answer"> kruisen/mollen<br><br>
       <input type="submit" value="Verbeter" id="submitBtn">
-      
     </center>
   </body>
 </html>
