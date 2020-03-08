@@ -28,8 +28,8 @@
       console.log(err);
     });
     
-    if(document.getElementById('submitBtn').clicked === true) {
-      
+    function answerCheck() {
+
       let checkAnswer = document.getElementById('answer');
       if(checkAnswer = data.kruisenenmollen) {
       
@@ -53,7 +53,7 @@
       <br>
       <input id="toonaard"><br>
       <input type="text" id="answer"> kruisen/mollen<br><br>
-      <input type="submit" value="Verbeter" id="submitBtn">
+      <input type="submit" value="Verbeter" id="submitBtn" onclick="answerCheck">
     </center>
   </body>
 </html>
