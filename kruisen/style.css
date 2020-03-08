@@ -19,6 +19,12 @@ button {
   width: 250px;
   margin-top: 200px;
   margin-right: 835px;
+  transition: ease-in-out 0.25s;
+  border-radius: 20px;
+}
+
+button:hover {
+  opacity: 20%;
 }
 
 #answer {

@@ -20,10 +20,8 @@ button {
   margin-top: 200px;
   margin-right: 835px;
   transition: ease-in-out 0.25s;
-  border-radius: 25px;
+  border-radius: 20px;
 }
-
-/* ok well ... */
 
 button:hover {
   opacity: 20%;
