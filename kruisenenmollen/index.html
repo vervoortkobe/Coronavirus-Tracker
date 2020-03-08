@@ -14,9 +14,7 @@
   </head>
   
   <script>
-    let data = {};
-    
-    fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
+    let data = fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
     .then(function (response) {
       return response.json();
     })
@@ -25,10 +23,12 @@
     })
     .catch(function (err) {
       console.log(err);
-      if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a mol with ${data.kruisenenmollen}")
+      if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a kruis/mol with ${data.kruisenenmollen}")
     });
 
     console.log(data.toonaard)
+    
+    document.getElementById('toonaard').value = data.toonaard;
     
     let checkAnswer = document.getElementById("answer")
     if(checkAnswer = data.kruisenenmollen) {
@@ -49,9 +49,7 @@
       </h1>
       <br>
       <br>
-      <div id="fetchedData">
-        undefined
-      </div>
+      <a id="toonaard"></a>
       <input type="text" id="answer"> kruisen/mollen<br><br>
       <input type="submit" value="Verbeter" id="submitBtn">
       
