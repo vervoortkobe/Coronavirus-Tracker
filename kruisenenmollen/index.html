@@ -14,20 +14,20 @@
   </head>
   
   <script>
-    fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
-    .then(function (response) {
-      return response.json();
-    })
-    .then(function (data) {
-      if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a kruis/mol with ${data.kruisenenmollen}")
+      fetch('https://kruisen-en-mollen-api.glitch.me/api/kruisenenmollen')
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (data) {
+        if(!data.kruisenenmollen) return alert("ERROR 409: Error while fetching a kruis/mol with ${data.kruisenenmollen}")
 
-      console.log(data.toonaard)
-      document.getElementById('toonaard').value = data.toonaard;
-    })
-    .catch(function (err) {
-      console.log(err);
-    });
-    
+        console.log(data.toonaard)
+        document.getElementById('toonaard').value = data.toonaard;
+      })
+      .catch(function (err) {
+        console.log(err);
+      });
+     
     function answerCheck() {
 
       let checkAnswer = document.getElementById('answer');
@@ -40,7 +40,6 @@
           alert(`❌ | Fout! ${data.toonaard} heeft niet ${checkAnswer}, maar ${data.kruisenenmollen} kruisen/mollen.`)
       }
     }
-    
   </script>
   
   <body>
@@ -53,7 +52,11 @@
       <br>
       <input id="toonaard"><br>
       <input type="text" id="answer"> kruisen/mollen<br><br>
-      <input type="submit" value="Verbeter" id="submitBtn" onclick="answerCheck">
+      <button type="button" class="btn btn-indigo btn-lg" style="float:right" id="submitBtn" onclick="answerCheck">Verbeter</button>
+      
+      <a href="">
+        <button type="button" class="btn btn-indigo btn-lg" style="float:right">Genereer andere toonaard</button>
+      </a>
     </center>
   </body>
 </html>
