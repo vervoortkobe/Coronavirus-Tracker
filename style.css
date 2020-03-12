@@ -11,7 +11,7 @@ body {
   color: white;
   font-family: 'Shadows Into Light', cursive;
   text-align: center;
-  background-image: url('https://cdn.glitch.com/550bb10d-c6eb-4dc4-bb53-0edcdbcd4ab9%2Fcoronavirus.jpg?v=1584050863928');
+  background-image: url('https://cdn.glitch.com/550bb10d-c6eb-4dc4-bb53-0edcdbcd4ab9%2F3.PNG?v=1584055137071');
   background-size: cover;
   height: 0;
   padding: 0;
@@ -47,12 +47,17 @@ button:hover {
   opacity: 20%;
 }
 
+footer:hover {
+  background: black;
+}
+
 footer {
   font-family: 'Shadows Into Light', cursive;
+  font-size: 75%;
   background: transparent;
   margin-bottom: 0px;
   margin-top: 100px;
-  height: 150px;
+  height: 125px;
 }
 
 p1 {
