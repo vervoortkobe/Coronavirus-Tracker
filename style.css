@@ -1,7 +1,8 @@
 h1 {
-  color: red;
+  color: white;
   font-family: 'Shadows Into Light', cursive;
   font-style: bold;
+  text-decoration: underline;
   font-size: 300%;
   text-align: center;
   margin-top: 100px;
@@ -29,7 +30,7 @@ input {
   height: 50px;
   width: 250px;
   transition: ease-in-out 0.25s;
-  border-radius: 20px;
+  border-radius: 100px;
 }
 
 button {
@@ -38,9 +39,9 @@ button {
   background-color: transparent;
   height: 50px;
   width: 250px;
-  margin-top: 175px;
+  margin-top: 160px;
   transition: ease-in-out 0.25s;
-  border-radius: 20px;
+  border-radius: 100px;
 }
 
 button:hover {

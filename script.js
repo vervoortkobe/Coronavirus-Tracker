@@ -24,6 +24,11 @@ fetch('https://coronavirus-tracker-api.herokuapp.com/all')
   console.log(data.confirmed.last_updated);
   document.getElementById('last_updated').value = last_updated;
   
+  //WORLD_POP
+  let world_pop = "7.53 billion";
+  console.log(world_pop);
+  document.getElementById('world_pop').value = world_pop;
+  
 })
 .catch(function (err) {
   console.log(err);
