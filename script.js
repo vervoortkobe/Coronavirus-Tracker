@@ -1,12 +1,14 @@
-fetch('https://kruisen-en-mollen.glitch.me/api/kruisen')
+fetch('https://coronavirus-tracker-api.herokuapp.com/all')
 .then(function (response) {
   return response.json();
 })
 .then(function (data) {
-  alert(`${data.kruisen}`);
+  if(!data.latest) return alert("ERROR 409: Error while fetching coronavirus statistics with ${data.latest}")
+  
+  console.log(data.latest.confirmed);
+  document.getElementById("confirmed").value === data.latest.confirmed;
+  
 })
 .catch(function (err) {
   console.log(err);
-  
-if(!data.kruisen) return alert("ERROR 409: Error while fetching a mol with ${data.kruisen}")
 });
