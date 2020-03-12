@@ -20,6 +20,18 @@ body {
   opacity: 100;
 }
 
+input {
+  font-size: 200%;
+  text-align: center;
+  color: white;
+  font-family: 'Shadows Into Light', cursive;
+  background-color: transparent;
+  height: 50px;
+  width: 250px;
+  transition: ease-in-out 0.25s;
+  border-radius: 20px;
+}
+
 button {
   color: white;
   font-family: 'Shadows Into Light', cursive;
@@ -27,7 +39,6 @@ button {
   height: 50px;
   width: 250px;
   margin-top: 200px;
-  margin-right: 835px;
   transition: ease-in-out 0.25s;
   border-radius: 20px;
 }
