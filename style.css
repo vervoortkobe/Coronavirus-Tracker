@@ -38,11 +38,24 @@ button {
   background-color: transparent;
   height: 50px;
   width: 250px;
-  margin-top: 200px;
+  margin-top: 175px;
   transition: ease-in-out 0.25s;
   border-radius: 20px;
 }
 
 button:hover {
   opacity: 20%;
+}
+
+footer {
+  font-family: 'Shadows Into Light', cursive;
+  background: transparent;
+  margin-bottom: 0px;
+  margin-top: 100px;
+  height: 150px;
+}
+
+p1 {
+  font-family: 'Shadows Into Light', cursive;
+  color: white;
 }

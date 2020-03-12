@@ -20,8 +20,9 @@ fetch('https://coronavirus-tracker-api.herokuapp.com/all')
   
   //LAST UPDATED
   console.log(data.confirmed.last_updated);
-  let last_updated = data.confirmed.last_updated.
-      document.getElementById('last_updated').value = data.confirmed.last_updated;
+  let last_updated = data.confirmed.last_updated.substr(0, 10);
+  console.log(data.confirmed.last_updated);
+  document.getElementById('last_updated').value = last_updated;
   
 })
 .catch(function (err) {
