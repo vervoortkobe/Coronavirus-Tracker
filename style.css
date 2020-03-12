@@ -1,8 +1,17 @@
+h1 {
+  color: white;
+  font-family: 'Shadows Into Light', cursive;
+  font-style: bold;
+  font-size: 300%;
+  text-align: center;
+  margin-top: 200px;
+}
+
 body {
   color: white;
-  font-family: helvetica, arial, sans-serif;
+  font-family: 'Shadows Into Light', cursive;
   text-align: center;
-  background-image: url('https://media.giphy.com/media/ysBUFRuOzMEsE/giphy.gif');
+  background-image: url('https://cdn.glitch.com/550bb10d-c6eb-4dc4-bb53-0edcdbcd4ab9%2Fcoronavirus.jpg?v=1584050863928');
   background-size: cover;
   height: 0;
   padding: 0;
@@ -13,7 +22,7 @@ body {
 
 button {
   color: white;
-  font-family: helvetica, arial, sans-serif;
+  font-family: 'Shadows Into Light', cursive;
   background-color: transparent;
   height: 50px;
   width: 250px;
