@@ -21,6 +21,11 @@ body {
   opacity: 100;
 }
 
+.btns {
+  cursor: pointer;
+  display: block;
+}
+
 input {
   font-size: 200%;
   text-align: center;
@@ -42,6 +47,7 @@ button {
   margin-top: 160px;
   transition: ease-in-out 0.25s;
   border-radius: 100px;
+  cursor: pointer;
 }
 
 input:hover {
