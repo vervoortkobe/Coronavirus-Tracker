@@ -7,16 +7,16 @@ fetch('https://coronavirus-tracker-api.herokuapp.com/all')
   if(!data.latest) return alert("ERROR 409: Error while fetching coronavirus statistics with ${data.latest}")
   
   // CONFIRMED
-  console.log(data.confirmed.locations[20].latest);
-  document.getElementById('confirmed').value = data.confirmed.locations[20].latest;
+  console.log(data.confirmed.locations[440].latest);
+  document.getElementById('confirmed').value = data.confirmed.locations[440].latest;
   
   // DEATHS
-  console.log(data.deaths.locations[20].latest);
-  document.getElementById('deaths').value = data.deaths.locations[20].latest;
+  console.log(data.deaths.locations[440].latest);
+  document.getElementById('deaths').value = data.deaths.locations[440].latest;
   
   // RECOVERED
-  console.log(data.recovered.locations[20].latest);
-  document.getElementById('recovered').value = data.recovered.locations[20].latest;
+  console.log(data.recovered.locations[440].latest);
+  document.getElementById('recovered').value = data.recovered.locations[440].latest;
   
   // LAST UPDATED
   console.log(data.confirmed.last_updated);
