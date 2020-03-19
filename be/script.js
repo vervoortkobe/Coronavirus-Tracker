@@ -24,7 +24,7 @@ fetch('https://coronavirus-tracker-api.herokuapp.com/all')
   console.log(last_updated);
   document.getElementById('last_updated').value = last_updated;
   
-  // BELGIUM_POP
+  // BE_POP
   let be_pop = "11.4 million";
   console.log(be_pop);
   document.getElementById('be_pop').value = be_pop;
