@@ -7,21 +7,21 @@ fetch('https://coronavirus-tracker-api.herokuapp.com/all')
   if(!data.latest) return alert("ERROR 409: Error while fetching coronavirus statistics with ${data.latest}")
   
   // CONFIRMED
-  console.log(data.latest.confirmed);
-  document.getElementById('confirmed').value = data.latest.confirmed;
+  console.log(data.confirmed.locations[20].latest);
+  document.getElementById('confirmed').value = data.confirmed.locations[20].latest;
   
   // DEATHS
-  console.log(data.latest.deaths);
-  document.getElementById('deaths').value = data.latest.deaths;
+  console.log(data.deaths.locations[20].latest);
+  document.getElementById('deaths').value = data.deaths.locations[20].latest;
   
   // RECOVERED
-  console.log(data.latest.recovered);
-  document.getElementById('recovered').value = data.latest.recovered;
+  console.log(data.recovered.locations[20].latest);
+  document.getElementById('recovered').value = data.recovered.locations[20].latest;
   
   // LAST UPDATED
   console.log(data.confirmed.last_updated);
   let last_updated = data.confirmed.last_updated.substr(0, 10);
-  console.log(data.confirmed.last_updated);
+  console.log(last_updated);
   document.getElementById('last_updated').value = last_updated;
   
   // BELGIUM_POP
