@@ -1,3 +1,12 @@
+1 {
+  text-align: center;
+}
+
+
+
+
+
+
 h1 {
   color: white;
   font-family: 'Shadows Into Light', cursive;
@@ -21,11 +30,6 @@ body {
   opacity: 100;
 }
 
-.btns {
-  cursor: pointer;
-  display: block;
-}
-
 input {
   font-size: 200%;
   text-align: center;
@@ -36,6 +40,10 @@ input {
   width: 250px;
   transition: ease-in-out 0.25s;
   border-radius: 100px;
+}
+
+input:hover {
+  transform: scale(1.1);
 }
 
 button {
@@ -50,16 +58,13 @@ button {
   cursor: pointer;
 }
 
-input:hover {
-  transform: scale(1.1);
-}
-
 button:hover {
   opacity: 20%;
 }
 
-footer:hover {
-  background: black;
+p1 {
+  font-family: 'Shadows Into Light', cursive;
+  color: white;
 }
 
 footer {
@@ -71,7 +76,6 @@ footer {
   height: 125px;
 }
 
-p1 {
-  font-family: 'Shadows Into Light', cursive;
-  color: white;
+footer:hover {
+  background: black;
 }
