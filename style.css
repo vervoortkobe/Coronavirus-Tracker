@@ -6,24 +6,21 @@ h1 {
   font-size: 300%;
   text-align: center;
   margin-top: 100px;
+  text-shadow: 2px 2px #ff0000;
 }
 
 body {
   color: white;
   font-family: 'Shadows Into Light', cursive;
   text-align: center;
-  background-image: url('https://cdn.glitch.com/550bb10d-c6eb-4dc4-bb53-0edcdbcd4ab9%2F1584785323085.png?v=1584792475634');
+  background-image: url('https://cdn.glitch.com/550bb10d-c6eb-4dc4-bb53-0edcdbcd4ab9%2F1584785323085(2).png?v=1584793414393');
   background-size: cover;
   height: 0;
   padding: 0;
   margin: 0 auto;
   greyscale: 100%;
   opacity: 100;
-}
-
-.backgrimg {
-  filter: blur(2px);
-  -webkit-filter: blur(2px);
+  text-shadow: 2px 2px #ff0000;
 }
 
 input {
@@ -36,6 +33,7 @@ input {
   width: 250px;
   transition: ease-in-out 0.25s;
   border-radius: 100px;
+  text-shadow: 2px 2px #ff0000;
 }
 
 input:hover {
@@ -52,15 +50,23 @@ button {
   transition: ease-in-out 0.25s;
   border-radius: 100px;
   cursor: pointer;
+  text-shadow: 2px 2px #ff0000;
 }
 
 button:hover {
   opacity: 20%;
 }
 
+h3 {
+  font-family: 'Shadows Into Light', cursive;
+  color: white;
+  text-shadow: 2px 2px #ff0000;
+}
+
 p1 {
   font-family: 'Shadows Into Light', cursive;
   color: white;
+  text-shadow: 0px 0px #000000;
 }
 
 footer {
