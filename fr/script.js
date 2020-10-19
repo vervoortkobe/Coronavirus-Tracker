@@ -4,23 +4,23 @@ fetch('https://api.covid19api.com/summary')
   return response.json();
 })
 .then(function (data) {
-  if(!data.Countries) return alert("ERROR 409: Error while fetching coronavirus statistics with ${data.Countries[]}")
+  if(!data.Countries[59]) return alert("ERROR 409: Error while fetching coronavirus statistics with ${data.Countries[59]}")
   
   // CONFIRMED
-  console.log(data.Countries[90].Country);
-  document.getElementById('confirmed').value = data.Countries[82].NewConfirmed;
+  console.log(data.Countries[59].NewConfirmed);
+  document.getElementById('confirmed').value = data.Countries[59].NewConfirmed;
   
   // DEATHS
-  console.log(data.Countries[82].NewRecovered);
-  document.getElementById('deaths').value = data.Countries[82].NewDeaths;
+  console.log(data.Countries[59].NewRecovered);
+  document.getElementById('deaths').value = data.Countries[59].NewDeaths;
   
   // RECOVERED
-  console.log(data.Countries[82].NewRecovered);
-  document.getElementById('recovered').value = data.Countries[82].NewRecovered;
+  console.log(data.Countries[59].NewRecovered);
+  document.getElementById('recovered').value = data.Countries[59].NewRecovered;
   
   // LAST UPDATED
-  console.log(data.confirmed.last_updated);
-  let last_updated = data.confirmed.last_updated.substr(0, 10);
+  console.log(data.Countries[59].Date);
+  let last_updated = data.Countries[59].Date.substr(0, 10);
   console.log(last_updated);
   document.getElementById('last_updated').value = last_updated;
   
